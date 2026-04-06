@@ -1,0 +1,16 @@
+name,price,unit,inStock,aliases
+rice,65,kg,true,"basmati,sona masuri,paddy"
+sugar,45,kg,true,"cheeni,sakkar"
+oil,180,liters,true,"tel,groundnut oil,sunflower oil"
+salt,25,kg,true,"uppu,common salt"
+dal,120,kg,true,"pesara,dal,moong dal"
+tea,200,kg,true,"chai,tea leaves"
+coffee,350,kg,true,"kaapi,coffee powder"
+biscuit,30,packs,true,"cookies,biscuits,parle"
+soap,40,packs,true,"sabunu,soap bars"
+shampoo,150,packs,true,"shampoo,conditioner"
+toothpaste,80,packs,true,"paste,dantakadha"
+flour,40,kg,true,"maida,atta"
+milk,60,liters,true,"paalu
+butter,200,packs,true,"butter"
+cheese,250,packs,true,"cheese"
